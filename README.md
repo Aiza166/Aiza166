@@ -11,7 +11,7 @@
 
 I'm **Aiza**, a final-year CS student at FAST NUCES, Karachi. I build LLM-powered tools end to end, from the database through to the browser, and I like the layers underneath: a Linux kernel module, [a compiler and VM for a pixel-art language](https://github.com/Aiza166/PixelForge-Compiler), and [an ML pipeline I audited until the honest number came out](https://github.com/Aiza166/NeuroDetect).
 
-Lately: built the AI analyst at **AlphaVenture**, a chat over 5,998 Y Combinator startups where an MCP server is the model's only path to the database. Before that, my part of [Baymax](https://github.com/Aiza166/baymax.app), a team-built career copilot in which a constraint solver validates the 90-day plan before the LLM writes it up.
+Lately: as an intern at **AlphaVenture**, I built [Hackerman](https://hackerman.alphaventure.com/), an AI analyst that chats over 5,998 Y Combinator startups where an MCP server is the model's only path to the database. Before that, my part of [Baymax](https://github.com/Aiza166/baymax.app), a team-built career copilot in which a constraint solver validates the 90-day plan before the LLM writes it up.
 
 Karachi 
 
